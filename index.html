@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Student Enrollment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Enrollment Portal</h1>
+        <p>Smart Student Enrollment Management System</p>
+    </header>
+
+    <div class="container">
+        <h2>Student Registration Form</h2>
+
+        <form id="registrationForm">
+
+            <label>Full Name</label>
+            <input type="text" id="name" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number"
+                   pattern="[0-9]{10}" maxlength="10" required>
+
+            <label>Date of Birth</label>
+            <input type="date" id="dob" required>
+
+            <label>Gender</label>
+            <select id="gender" required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label>Address</label>
+            <textarea id="address" placeholder="Enter your address" required></textarea>
+
+            <label>Course</label>
+            <select id="course" required>
+                <option value="">Select Course</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Com</option>
+                <option>B.Sc</option>
+                <option>B.E / B.Tech</option>
+                <option>MCA</option>
+            </select>
+
+            <label>Qualification</label>
+            <select id="qualification" required>
+                <option value="">Select Qualification</option>
+                <option>PUC</option>
+                <option>12th Standard</option>
+                <option>Diploma</option>
+                <option>Other</option>
+            </select>
+
+            <button type="submit">Register Student</button>
+
+        </form>
+
+        <p id="message"></p>
+
+        <h2>Registered Students</h2>
+
+        <div id="studentList">
+            <p>No students registered yet.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Student Enrollment Portal</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
